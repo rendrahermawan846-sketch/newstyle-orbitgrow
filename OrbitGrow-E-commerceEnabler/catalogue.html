@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OrbitGrow - Product Catalogue</title>
+    <link rel="stylesheet" href="style-css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="container">
+        <a href="index.html" class="logo">ORBIT <span>GROW</span></a>
+
+        <div class="menu-toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="services.html">SERVICES</a></li>
+          <li class="active"><a href="catalogue.html">CATALOGUE</a></li>
+          <li><a href="packages.html">PACKAGES</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="page-container">
+      <section id="catalogue" class="container">
+        <h2>PRODUCT CATALOGUE</h2>
+        <p class="section-subtitle">
+          Selamat datang di tempat para beauty enthusiast sejati. Temukan hidden
+          gems di sini.
+        </p>
+        <div class="catalogue-grid">
+          <div class="product-card">
+            <img src="images/luminaluxe-product.jpg" alt="Lumina Luxe Serum" />
+            <h3>Lumina Luxe Cellular Renewal Serum</h3>
+            <a
+              href="#"
+              class="btn-details"
+              data-img="images/luminaluxe-product.jpg"
+              data-title="Lumina Luxe Cellular Renewal Serum"
+              data-desc="Serum anti-aging yang menggunakan peptida dan stem cell untuk merangsang kolagen, menghaluskan kerutan, dan mengembalikan kekencangan kulit."
+              data-ingredients="Peptida Kompleks, Plant Stem Cells, Multi-Molecular Hyaluronic Acid, Retinoid generasi baru."
+              data-volume="30ml"
+              data-price="Rp 62.000"
+              data-rating="4.7"
+              data-shopee="https://shopee.co.id/toko-kamu"
+              data-tiktok="https://tiktok.com/@toko-kamu"
+            >
+              VIEW DETAILS
+            </a>
+          </div>
+          <div class="product-card">
+            <img
+              src="images/aethelglow-product.jpg"
+              alt="Aethel Glow Moisturizer"
+            />
+            <h3>Aethel Glow Nourishing Botanical Moisturizer</h3>
+            <a
+              href="#"
+              class="btn-details"
+              data-img="images/aethelglow-product.jpg"
+              data-title="Aethel Glow Nourishing Botanical Moisturizer"
+              data-desc="Daily moisturizer ringan yang menutrisi, menggunakan minyak Green Tea dan Rosehip untuk mengunci kelembapan, memperkuat skin barrier, dan melindungi dari lingkungan, menghasilkan kulit yang halus dan bercahaya."
+              data-ingredients="Minyak Green Tea, Minyak Rosehip, Shea Butter, Glycerin Nabati."
+              data-volume="50ml"
+              data-price="Rp 47.000"
+              data-rating="4.6"
+              data-shopee="https://shopee.co.id/toko-kamu"
+              data-tiktok="https://tiktok.com/@toko-kamu"
+            >
+              VIEW DETAILS
+            </a>
+          </div>
+
+          <div class="product-card">
+            <img src="images/vividmuse-product.jpg" alt="Vivid Muse Lip Ink" />
+            <h3>Vivid Muse Velour Lip Ink (6 Shades)</h3>
+            <a
+              href="#"
+              class="btn-details"
+              data-img="images/vividmuse-product.jpg"
+              data-title="Vivid Muse Lip Ink"
+              data-desc="Lip Ink  yang sempurna untuk tampilan alami dan elegan,lembut dan menawan."
+              data-ingredients="Peptida Kompleks, Plant Stem Cells, Multi-Molecular Hyaluronic Acid, Retinoid generasi baru."
+              data-volume="30ml"
+              data-price="Rp 35.000"
+              data-rating="4.6"
+              data-shopee="https://shopee.co.id/toko-kamu"
+              data-tiktok="https://tiktok.com/@toko-kamu"
+            >
+              VIEW DETAILS
+            </a>
+          </div>
+
+          <div class="product-card">
+            <img
+              src="images/elysian-product.jpg"
+              alt="Elysian Beauty Glow Cushion"
+            />
+            <h3>Elysian Beauty Flawless Glow Cushion</h3>
+            <a
+              href="#"
+              class="btn-details"
+              data-img="images/elysian-product.jpg"
+              data-title="Elysian Beauty Glow Cushion"
+              data-desc="Cushion mewah dengan coverage medium to full, memberikan hasil akhir luminous seperti sutra yang menyamarkan imperfections, meratakan warna kulit, dan diperkaya dengan SPF 25 untuk perlindungan ringan."
+              data-ingredients="Luminous finish, medium-to-full coverage, SPF 25, long-lasting."
+              data-volume="30ml"
+              data-price="Rp 51.600"
+              data-rating="4.5"
+              data-shopee="https://shopee.co.id/toko-kamu"
+              data-tiktok="https://tiktok.com/@toko-kamu"
+            >
+              VIEW DETAILS
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="product-modal" class="modal-overlay">
+      <div class="modal-content-new">
+        <span class="close-modal">&times;</span>
+        <div class="modal-layout">
+          <div class="modal-left">
+            <div class="modal-img-container">
+              <img id="modal-image" src="" alt="Product" />
+            </div>
+            <div class="modal-actions">
+              <a
+                href="#"
+                id="btn-shopee"
+                class="btn-store shopee"
+                target="_blank"
+                >SHOPEE</a
+              >
+              <a
+                href="#"
+                id="btn-tiktok"
+                class="btn-store tiktok"
+                target="_blank"
+                >TIKTOK SHOP</a
+              >
+            </div>
+          </div>
+          <div class="modal-right">
+            <h3 id="modal-title">Nama Produk</h3>
+            <p id="modal-desc">Deskripsi produk...</p>
+            <div class="modal-meta">
+              <p>
+                <strong>Ingredients:</strong>
+                <span id="modal-ingredients">-</span>
+              </p>
+              <p><strong>Volume:</strong> <span id="modal-volume">-</span></p>
+            </div>
+            <div class="modal-footer-info">
+              <div class="price-box">
+                <span class="label">Price:</span>
+                <span id="modal-price" class="price-value">Rp 0</span>
+              </div>
+              <div class="rating-box">
+                <span id="modal-rating">0.0</span> <i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 OrbitGrow. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script-js/script.js"></script>
+  </body>
+</html>
